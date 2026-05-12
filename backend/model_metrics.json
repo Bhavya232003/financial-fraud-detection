@@ -1,0 +1,20 @@
+{
+  "Logistic Regression": {
+    "f1": 0.3405,
+    "f2": 0.491,
+    "auc": 0.8268,
+    "best_thresh": 0.54
+  },
+  "Random Forest": {
+    "f1": 0.6224,
+    "f2": 0.7081,
+    "auc": 0.9505,
+    "best_thresh": 0.6
+  },
+  "XGBoost": {
+    "f1": 0.6225,
+    "f2": 0.7343,
+    "auc": 0.9579,
+    "best_thresh": 0.6
+  }
+}
